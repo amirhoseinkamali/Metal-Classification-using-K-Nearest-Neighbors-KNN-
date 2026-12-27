@@ -62,7 +62,7 @@ Metal-Classification-KNN/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Metal-Classification-KNN.git
+git clone https://github.com/amirhoseinkamali/Metal-Classification-using-K-Nearest-Neighbors-KNN-.git
 ```
 
 ### 2. Install dependencies
